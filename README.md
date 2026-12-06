@@ -43,11 +43,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2302](https://github.com/ethereum/pm/issues/2302) in [ethereum/pm](https://github.com/ethereum/pm)
-2. 💪 Opened PR [#14](https://github.com/jtraglia/consensus-specs/pull/14) in [jtraglia/consensus-specs](https://github.com/jtraglia/consensus-specs)
-3. 🎉 Merged PR [#12299](https://github.com/ethereum/EIPs/pull/12299) in [ethereum/EIPs](https://github.com/ethereum/EIPs)
-4. 🗣 Commented on [#12299](https://github.com/ethereum/EIPs/pull/12299#issuecomment-5889634858) in [ethereum/EIPs](https://github.com/ethereum/EIPs)
-5. 🗣 Commented on [#12072](https://github.com/ethereum/EIPs/pull/12072#issuecomment-5757125260) in [ethereum/EIPs](https://github.com/ethereum/EIPs)
+1. 💪 Opened PR [#12792](https://github.com/ethereum/EIPs/pull/12792) in [ethereum/EIPs](https://github.com/ethereum/EIPs)
+2. ❗ Opened issue [#3](https://github.com/ethereum/network-specs/issues/3) in [ethereum/network-specs](https://github.com/ethereum/network-specs)
+3. ❗ Opened issue [#2](https://github.com/ethereum/network-specs/issues/2) in [ethereum/network-specs](https://github.com/ethereum/network-specs)
+4. ❗ Opened issue [#2326](https://github.com/ethereum/pm/issues/2326) in [ethereum/pm](https://github.com/ethereum/pm)
+5. ❗ Opened issue [#2302](https://github.com/ethereum/pm/issues/2302) in [ethereum/pm](https://github.com/ethereum/pm)
 <!--END_SECTION:activity-->
 
 </details>
